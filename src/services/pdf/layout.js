@@ -172,8 +172,11 @@ function extractQualityItems(component, categoryTitle) {
   if (td.uValue) {
     items.push({ label: 'Wärmedämmwert (U)', value: td.uValue, highlight: true });
   }
+  if (td.uwValue) {
+    items.push({ label: 'U-Wert Fenster (Uw)', value: td.uwValue, highlight: true });
+  }
   if (td.ugValue) {
-    items.push({ label: 'U-Wert Fenster', value: td.ugValue, highlight: true });
+    items.push({ label: 'U-Wert Glas (Ug)', value: td.ugValue, highlight: !td.uwValue });
   }
   if (td.fireRating) {
     // Wert wie in der Leistungsbeschreibung (z. B. "F30B/F90B"), nicht umrechnen

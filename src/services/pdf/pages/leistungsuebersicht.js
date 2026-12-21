@@ -108,7 +108,7 @@ module.exports = {
       'Fliesen',
       'Sanitärobjekte von Markenherstellern',
       'Innentüren',
-      'Malerarbeiten (weiß streichen)',
+      'Malerarbeiten (Anstrich frei wählbar)',
       'Laminat oder Parkett'
     );
 

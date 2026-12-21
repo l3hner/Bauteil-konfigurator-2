@@ -113,8 +113,10 @@ module.exports = {
       if (wall?.technicalDetails?.uValue) {
         techSpecs.push({ label: 'U-Wert Wand', value: wall.technicalDetails.uValue });
       }
-      if (windowData?.technicalDetails?.ugValue) {
-        techSpecs.push({ label: 'U-Wert Fenster', value: windowData.technicalDetails.ugValue });
+      if (windowData?.technicalDetails?.uwValue) {
+        techSpecs.push({ label: 'Uw Fenster', value: windowData.technicalDetails.uwValue });
+      } else if (windowData?.technicalDetails?.ugValue) {
+        techSpecs.push({ label: 'Ug Glas', value: windowData.technicalDetails.ugValue });
       }
       if (lueftung?.technicalDetails?.heatRecovery) {
         techSpecs.push({ label: 'WRG', value: lueftung.technicalDetails.heatRecovery });

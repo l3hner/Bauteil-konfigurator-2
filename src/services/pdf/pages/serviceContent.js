@@ -20,7 +20,7 @@ module.exports = {
       ['Budgetoptimierte Grundrisse', 'Optimale Raumaufteilung für jedes Budget'],
       ['Individuelle Ausbaustufen', 'Flexible Ausstattungsoptionen nach Ihren Wünschen'],
       ['Wohngesunde Materialien', 'ESB-Platten statt OSB – zertifiziert emissionsarm'],
-      ['Premium-Ausstattung', 'Vaillant & Viessmann Wärmepumpen, Markenhersteller im Sanitärbereich, wie z. B. Laufen, Villeroy & Boch oder gleichwertig'],
+      ['Premium-Ausstattung', 'Wärmepumpen von Vaillant, Viessmann und Tecalor, Markenhersteller im Sanitärbereich, wie z. B. Laufen, Villeroy & Boch oder gleichwertig'],
       ['Kompletter Innenausbau', 'Elektroinstallation, Sanitärinstallation und Bodenbeläge – alles aus einer Hand'],
       ['Persönliche Projektbetreuung', 'Ihr Ansprechpartner von Planung bis Schlüsselübergabe'],
       ['Zugeschnittene Hausempfehlungen', 'Individuelle Beratung passend zu Ihren Bedürfnissen'],

@@ -52,7 +52,7 @@ describe('PDF Generator Tests', () => {
       innerwall: 'innenwand-esb-gipskarton',
       window: 'kunststoff',
       tiles: 'beton',
-      heizung: 'viessmann',
+      heizung: 'tecalor-ttl',
       lueftung: 'keine',
       rooms: {
         erdgeschoss: [],
@@ -86,7 +86,7 @@ describe('PDF Generator Tests', () => {
       innerwall: 'innenwand-esb-gipskarton',
       window: 'kunststoff',
       tiles: 'beton',
-      heizung: 'viessmann',
+      heizung: 'tecalor-ttl',
       lueftung: 'keine',
       rooms: null, // Invalid
       eigenleistungen: []

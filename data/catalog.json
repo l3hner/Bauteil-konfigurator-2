@@ -429,10 +429,10 @@
       "id": "kunststoff",
       "name": "Kunststofffenster",
       "emotionalHook": "Dreifach verglast, im Werk passgenau eingebaut – Fenster für Wärme, Ruhe und Sicherheit.",
-      "description": "Fenster und Terrassentüren aus weißem Mehrkammer-Kunststoffprofil mit Stahlkern und Mehrfachfalz, im Werk passgenau in die Wand eingebaut. 3-fach Wärmeschutzglas mit Ug-Wert 0,6 W/(m²K). Beschlagstechnik in Anlehnung an RC2.",
+      "description": "Fenster und Terrassentüren aus weißem Mehrkammer-Kunststoffprofil mit Stahlkern und Mehrfachfalz, im Werk passgenau in die Wand eingebaut. 3-fach Wärmeschutzglas mit Ug-Wert 0,5 W/(m²K), Fenster-U-Wert Uw 0,77 W/(m²K). Beschlagstechnik in Anlehnung an RC2.",
       "securityClass": "in Anlehnung an RC2",
       "premiumFeatures": [
-        "3-fach Wärmeschutzglas mit Ug-Wert 0,6 W/(m²K) im Standard",
+        "Fenster-U-Wert Uw 0,77 W/(m²K), 3-fach Wärmeschutzglas mit Ug-Wert 0,5 W/(m²K) im Standard",
         "Im Werk passgenau in die Wand eingebaut",
         "Beschlagstechnik in Anlehnung an RC2 im Standard",
         "Außensimse aus eloxiertem Aluminium, Innensimse aus Naturstein"
@@ -444,7 +444,7 @@
         },
         {
           "name": "3-fach Wärmeschutzglas",
-          "value": "Ug 0,6"
+          "value": "Ug 0,5"
         },
         {
           "name": "Einhebelbeschlag, Beschlagstechnik in Anlehnung an RC2",
@@ -456,7 +456,8 @@
         }
       ],
       "technicalDetails": {
-        "ugValue": "0,6 W/(m²K)",
+        "uwValue": "0,77 W/(m²K)",
+        "ugValue": "0,5 W/(m²K)",
         "profile": "Mehrkammer-Kunststoffprofil mit Stahlkern und Mehrfachfalz",
         "glazing": "3-fach Wärmeschutzglas; der Ug-Wert kann je nach Glasart (z. B. VSG, ESG, Schallschutz) abweichen",
         "securityFeatures": "Beschlagstechnik in Anlehnung an RC2",
@@ -468,7 +469,7 @@
         "Rollläden an Fenstern und Terrassentüren, wo konstruktiv möglich",
         "Farbe der Außensimse und Steinart der Innensimse wählen Sie im Bemusterungsgespräch"
       ],
-      "comparisonNotes": "Fragen Sie gezielt nach diesen Punkten:\n\n1. Welchen Ug-Wert hat das Glas im Standard? (Lehner Haus: 0,6 W/(m²K) bei 3-fach Wärmeschutzglas)\n\n2. Werden die Fenster im Werk oder auf der Baustelle eingebaut? (Lehner Haus: im Werk, passgenau in die Wand)\n\n3. Welche Sicherheitsbeschläge sind im Standard enthalten? (Lehner Haus: Beschlagstechnik in Anlehnung an RC2)\n\n4. Sind Rollläden, Außen- und Innensimse im Preis enthalten? (Lehner Haus: ja, laut Leistungsbeschreibung)",
+      "comparisonNotes": "Fragen Sie gezielt nach diesen Punkten:\n\n1. Welchen U-Wert hat das ganze Fenster (Uw) und welchen das Glas (Ug)? (Lehner Haus: Uw 0,77 W/(m²K), Ug 0,5 W/(m²K) bei 3-fach Wärmeschutzglas)\n\n2. Werden die Fenster im Werk oder auf der Baustelle eingebaut? (Lehner Haus: im Werk, passgenau in die Wand)\n\n3. Welche Sicherheitsbeschläge sind im Standard enthalten? (Lehner Haus: Beschlagstechnik in Anlehnung an RC2)\n\n4. Sind Rollläden, Außen- und Innensimse im Preis enthalten? (Lehner Haus: ja, laut Leistungsbeschreibung)",
       "filePath": "assets/variants/windows/kunststoff-technical.png",
       "technicalDrawing": "assets/variants/windows/kunststoff-technical.png",
       "totalThickness": false
@@ -477,7 +478,7 @@
       "id": "holz-alu",
       "name": "Holz-Aluminium-Fenster",
       "emotionalHook": "Echtes Holz innen, wartungsfreies Aluminium außen – das Fenster, das Sie nie wieder streichen müssen.",
-      "description": "Fenster mit Echtholz-Innenseite und witterungsbeständiger Aluminium-Außenschale. 3-fach Wärmeschutzglas mit Ug-Wert 0,6 W/(m²K). Beschlagstechnik in Anlehnung an RC2.",
+      "description": "Fenster mit Echtholz-Innenseite und witterungsbeständiger Aluminium-Außenschale. 3-fach Wärmeschutzglas mit Ug-Wert 0,5 W/(m²K), Fenster-U-Wert Uw 0,86 W/(m²K). Beschlagstechnik in Anlehnung an RC2.",
       "securityClass": "in Anlehnung an RC2",
       "premiumFeatures": [
         "Dreischicht-Leimholz innen - keine Furniere",
@@ -494,7 +495,7 @@
         },
         {
           "name": "3-fach Wärmeschutzverglasung",
-          "value": "Ug 0,6"
+          "value": "Ug 0,5"
         },
         {
           "name": "Einhebelbeschlag, Beschlagstechnik in Anlehnung an RC2",
@@ -502,7 +503,8 @@
         }
       ],
       "technicalDetails": {
-        "ugValue": "0,6 W/(m²K)",
+        "uwValue": "0,86 W/(m²K)",
+        "ugValue": "0,5 W/(m²K)",
         "profile": "Dreischicht-Leimholz innen, pulverbeschichtetes Aluminium außen (mind. 1,5mm)",
         "glazing": "3-fach Verglasung",
         "securityFeatures": "Beschlagstechnik in Anlehnung an RC2"
@@ -511,12 +513,11 @@
         "Natürliche Holzoptik für gehobenes Wohnambiente",
         "Wartungsfreie Aluminiumaußenseite – kein Streichen nötig",
         "Lebensdauer 40+ Jahre bei richtiger Pflege",
-        "Beste Wärmedämmung gleich Kunststoff",
         "Deutliche Wertsteigerung der Immobilie",
         "Höhere Maßhaltigkeit bei Schiebetüren – kein Klemmen durch thermische Ausdehnung",
         "Optimale Dichtigkeit auch ab Fensterbreiten von 2 Metern"
       ],
-      "comparisonNotes": "Fragen Sie gezielt nach diesen Punkten:\n\n1. Ist die Innenseite aus Leimholz oder nur furniert?\n\n2. Wie dick ist die Aluminium-Außenschale?\n\n3. Welchen Ug-Wert hat das Glas? (Lehner Haus: 0,6 W/(m²K))\n\n4. Welche Sicherheitsbeschläge sind im Standard enthalten? (Lehner Haus: Beschlagstechnik in Anlehnung an RC2)",
+      "comparisonNotes": "Fragen Sie gezielt nach diesen Punkten:\n\n1. Ist die Innenseite aus Leimholz oder nur furniert?\n\n2. Wie dick ist die Aluminium-Außenschale?\n\n3. Welchen U-Wert hat das ganze Fenster (Uw) und welchen das Glas (Ug)? (Lehner Haus: Uw 0,86 W/(m²K), Ug 0,5 W/(m²K))\n\n4. Welche Sicherheitsbeschläge sind im Standard enthalten? (Lehner Haus: Beschlagstechnik in Anlehnung an RC2)",
       "filePath": "assets/variants/windows/holz-alu-technical.png",
       "technicalDrawing": "assets/variants/windows/holz-alu-technical.png",
       "totalThickness": false
@@ -888,6 +889,109 @@
       "comparisonNotes": "Fragen Sie gezielt nach diesen Punkten:\n\n1. Welches Fabrikat und welches Modell sind im Preis enthalten? (Lehner Haus: steht mit Typ in der Leistungsbeschreibung)\n\n2. Welches Kältemittel wird verwendet? (Lehner Haus: natürliches Kältemittel R290)\n\n3. Sind Warmwasserspeicher, Regelung, Inbetriebnahme und Einweisung enthalten? (Lehner Haus: ja)\n\n4. Wer berechnet den Wärmebedarf? (Lehner Haus: Ingenieure nach DIN 4701, Auslegung monoenergetisch)\n\n5. Ist die Fußbodenheizung im Preis enthalten? (Lehner Haus: laut Leistungsbeschreibung)",
       "filePath": "assets/variants/heizung/viessmann-technical.png",
       "technicalDrawing": "assets/variants/heizung/viessmann-technical.png",
+      "totalThickness": false
+    },
+    {
+      "id": "tecalor-ttl",
+      "name": "Tecalor TTL ICS Wärmepumpe",
+      "emotionalHook": "Wärme aus der Außenluft – im Haus aufgestellt, mit natürlichem Kältemittel und vorbereitet für Ihren Solarstrom.",
+      "description": "Luft-Wasser-Wärmepumpe zur Innenaufstellung Tecalor TTL 5.1 oder 7.1 ICS (5,2 kW oder 6,7 kW bei A-7/W35), SG-Ready, mit 300-Liter-Warmwasserspeicher, Kompaktpufferspeicher, witterungsgeführter Regelung mit Außenfühler sowie Zu- und Abluftkanal mit Wetterschutzgitter. Natürliches Kältemittel R290. Energieeffizienz Heizen A++ (W55) und A+++ (W35). Bei Aufstellung im Keller sind Betonlichtschacht und Ausmauerung der Wanddurchführung bauherrenseits.",
+      "layers": [
+        {
+          "name": "Wärmepumpe zur Innenaufstellung Tecalor TTL ICS",
+          "value": "5.1 oder 7.1"
+        },
+        {
+          "name": "Warmwasserspeicher",
+          "value": "300 Liter"
+        },
+        {
+          "name": "Kompaktpufferspeicher",
+          "value": ""
+        },
+        {
+          "name": "Witterungsgeführte Regelung mit Außenfühler",
+          "value": ""
+        },
+        {
+          "name": "Zu- und Abluftkanal, Wanddurchführung, Wetterschutzgitter",
+          "value": ""
+        },
+        {
+          "name": "Kältemittel",
+          "value": "R290"
+        },
+        {
+          "name": "Fußbodenheizung mit Etagenverteiler und Stellmotoren",
+          "value": ""
+        }
+      ],
+      "technicalDetails": {
+        "refrigerant": "R290 – natürliches Kältemittel",
+        "efficiency": "Heizen W55 A++ / W35 A+++",
+        "power": "5,2 kW oder 6,7 kW bei A-7/W35",
+        "position": "Pos. 78.010"
+      },
+      "advantages": [
+        "Aufstellung im Haus – kein Außengerät im Garten",
+        "Natürliches Kältemittel R290",
+        "SG-Ready – vorbereitet für die Einbindung von Solarstrom",
+        "Energieeffizienz Heizen A++ (W55) und A+++ (W35)",
+        "Inbetriebnahme und Einweisung enthalten"
+      ],
+      "comparisonNotes": "Fragen Sie gezielt nach diesen Punkten:\n\n1. Welches Fabrikat und welches Modell sind im Preis enthalten? (Lehner Haus: steht mit Typ in der Leistungsbeschreibung)\n\n2. Welches Kältemittel wird verwendet? (Lehner Haus: natürliches Kältemittel R290)\n\n3. Sind Warmwasserspeicher, Regelung, Inbetriebnahme und Einweisung enthalten? (Lehner Haus: ja)\n\n4. Wer berechnet den Wärmebedarf? (Lehner Haus: Ingenieure nach DIN 4701, Auslegung monoenergetisch)\n\n5. Ist die Fußbodenheizung im Preis enthalten? (Lehner Haus: laut Leistungsbeschreibung)",
+      "totalThickness": false
+    },
+    {
+      "id": "tecalor-thz",
+      "name": "Tecalor THZ Topline Wärmepumpe mit Lüftung",
+      "emotionalHook": "Heizen, Warmwasser und frische Luft aus einem Gerät – im Haus aufgestellt, mit natürlichem Kältemittel.",
+      "description": "Luft-Wasser-Wärmepumpe zur Innenaufstellung mit integrierter Wohnraumlüftung Tecalor THZ 5.1 oder 7.1 IBC Topline (5,02 kW oder 6,42 kW bei A-7/W35), SG-Ready, mit 235-Liter-Warmwasserspeicher, Ausdehnungsgefäß 25 Liter, Außenfühler sowie Zu- und Abluftkanal mit Wetterschutzgitter. Lüftungsverrohrung bis 160 m² Wohnfläche enthalten. Natürliches Kältemittel R290. Energieeffizienz Heizen A++ (W55 und W35). Bei Aufstellung im Keller sind Betonlichtschacht und Ausmauerung der Wanddurchführung bauherrenseits.",
+      "layers": [
+        {
+          "name": "Wärmepumpe mit integrierter Lüftung Tecalor THZ IBC Topline",
+          "value": "5.1 oder 7.1"
+        },
+        {
+          "name": "Warmwasserspeicher",
+          "value": "235 Liter"
+        },
+        {
+          "name": "Ausdehnungsgefäß",
+          "value": "25 Liter"
+        },
+        {
+          "name": "Lüftungsverrohrung",
+          "value": "bis 160 m² Wfl."
+        },
+        {
+          "name": "Zu- und Abluftkanal, Wanddurchführung, Wetterschutzgitter",
+          "value": ""
+        },
+        {
+          "name": "Kältemittel",
+          "value": "R290"
+        },
+        {
+          "name": "Fußbodenheizung mit Etagenverteiler und Stellmotoren",
+          "value": ""
+        }
+      ],
+      "technicalDetails": {
+        "refrigerant": "R290 – natürliches Kältemittel",
+        "efficiency": "Heizen W55 A++ / W35 A++",
+        "power": "5,02 kW oder 6,42 kW bei A-7/W35",
+        "position": "Pos. 78.310"
+      },
+      "advantages": [
+        "Heizung, Warmwasser und Wohnraumlüftung in einem Gerät",
+        "Lüftungsverrohrung bis 160 m² Wohnfläche enthalten",
+        "Aufstellung im Haus – kein Außengerät im Garten",
+        "Natürliches Kältemittel R290",
+        "SG-Ready – vorbereitet für die Einbindung von Solarstrom",
+        "Inbetriebnahme und Einweisung enthalten"
+      ],
+      "comparisonNotes": "Fragen Sie gezielt nach diesen Punkten:\n\n1. Welches Fabrikat und welches Modell sind im Preis enthalten? (Lehner Haus: steht mit Typ in der Leistungsbeschreibung)\n\n2. Welches Kältemittel wird verwendet? (Lehner Haus: natürliches Kältemittel R290)\n\n3. Sind Warmwasserspeicher, Regelung, Inbetriebnahme und Einweisung enthalten? (Lehner Haus: ja)\n\n4. Wer berechnet den Wärmebedarf? (Lehner Haus: Ingenieure nach DIN 4701, Auslegung monoenergetisch)\n\n5. Ist die Fußbodenheizung im Preis enthalten? (Lehner Haus: laut Leistungsbeschreibung)\n\n6. Ist eine Wohnraumlüftung enthalten, und bis zu welcher Wohnfläche? (Lehner Haus: integriert, Lüftungsverrohrung bis 160 m²)",
       "totalThickness": false
     }
   ],

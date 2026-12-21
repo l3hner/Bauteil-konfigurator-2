@@ -29,8 +29,9 @@ module.exports = {
     // Fenster-Ug-Wert aus der tatsächlich gewählten Variante (Katalog, technicalDetails.ugValue)
     const fenster = submission ? catalogService.getVariantById('windows', submission.window) : null;
     const ugWert = fenster && fenster.technicalDetails && fenster.technicalDetails.ugValue;
+    const uwWert = fenster && fenster.technicalDetails && fenster.technicalDetails.uwValue;
     const fensterText = ugWert
-      ? `3-fach Verglasung serienmäßig? Lehner Haus: ja – Ug ${ugWert} (${fenster.name}).`
+      ? `3-fach Verglasung serienmäßig? Lehner Haus: ja – ${uwWert ? `Uw ${uwWert}, ` : ''}Ug ${ugWert} (${fenster.name}).`
       : '3-fach Verglasung serienmäßig? Lehner Haus: ja.';
 
     const checklistItems = [

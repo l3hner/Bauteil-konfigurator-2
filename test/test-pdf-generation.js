@@ -29,7 +29,7 @@ async function testPDFGeneration() {
       window: 'kunststoff-3fach',
       tiles: 'ton-rot',
       haustyp: 'einfamilienhaus',
-      heizung: 'vaillant-arotherm',
+      heizung: 'tecalor-ttl',
       lueftung: 'zentral-waermerueckgewinnung',
       rooms: {
         erdgeschoss: [

@@ -34,7 +34,7 @@ module.exports = {
       ['Bauleitung inklusive',
         'Ein Bauleiter betreut Sie über die gesamte Bauzeit. Unser eigenes, ständig geschultes Montageteam stellt Ihr Haus auf.'],
       ['Markenfabrikate',
-        'Wärmepumpe von Vaillant oder Viessmann, Dachsteine von Nelskamp, Lüftung von Viessmann oder Vaillant – die Fabrikate stehen in der Leistungsbeschreibung.'],
+        'Wärmepumpe von Vaillant, Viessmann oder Tecalor, Dachsteine von Nelskamp, Lüftung von Viessmann oder Vaillant – die Fabrikate stehen in der Leistungsbeschreibung.'],
       ['Ausstattung zum Anfassen',
         'Haustür, Innentüren, Böden, Fliesen und Sanitär wählen Sie in unserem Ausstattungsgespräch an Mustern aus – bevor produziert wird.']
     ];

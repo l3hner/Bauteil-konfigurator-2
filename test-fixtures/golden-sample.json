@@ -14,7 +14,7 @@
   "decke": "holzbalkendecke",
   "window": "holz-alu",
   "tiles": "ton",
-  "heizung": "vaillant",
+  "heizung": "tecalor-thz",
   "lueftung": "zentral",
   "rooms": {
     "erdgeschoss": [
